@@ -5,6 +5,7 @@
 Removes the invisible overlay in App Builder and Experience Builder that only lets you drag components around, so you can interact with your components on the canvas. It is on by default; turn it off in the component's properties to get the normal drag-only behavior back.
 
 Tested on app, home and record pages and in Experience Cloud, with Lightning Web Security both on and off.
+
 [Watch the demo](https://www.youtube.com/watch?v=f1Y_rRvppAg)
 
 ## Install
