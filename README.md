@@ -1,6 +1,6 @@
 # UDG Builder Unshield
 
-*From the author of Universal Data Grid.*
+*From the author of [Universal Data Grid]([url](https://appexchange.salesforce.com/appxListingDetail?listingId=e35860e0-9d5d-40a8-ac6b-4cf8d5d17b66)).*
 
 Removes the invisible overlay in App Builder and Experience Builder that only lets you drag components around, so you can interact with your components on the canvas. It is on by default; turn it off in the component's properties to get the normal drag-only behavior back.
 
