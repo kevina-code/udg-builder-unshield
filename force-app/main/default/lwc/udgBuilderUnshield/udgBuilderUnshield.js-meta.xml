@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  UDG Builder Unshield - from the author of Universal Data Grid.
+  MIT License. Provided as is, with no warranty and no liability. Use at your own risk.
+  See udgBuilderUnshield.js for the full license text.
+-->
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>UDG Builder Unshield</masterLabel>
+    <description>From the author of Universal Data Grid. Removes the App Builder and Experience Builder overlay so canvas components can be clicked. Components become fully live. Use at your own risk. No effect outside the builders.</description>
+    <targets>
+        <target>lightning__AppPage</target>
+        <target>lightning__RecordPage</target>
+        <target>lightning__HomePage</target>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__AppPage,lightning__RecordPage,lightning__HomePage">
+            <property name="enabled" type="Boolean" default="true" label="Remove builder shield" />
+        </targetConfig>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="enabled" type="Boolean" default="true" label="Remove builder shield" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

@@ -1,0 +1,32 @@
+# Salesforce cache
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+
+# LWC VSCode autocomplete
+**/lwc/jsconfig.json
+
+# LWC Jest coverage reports
+coverage/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Eslint cache
+.eslintcache
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+
+# Local credentials and environment files
+.env
+*.key
