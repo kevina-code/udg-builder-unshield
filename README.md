@@ -8,8 +8,8 @@ Tested on app, home and record pages and in Experience Cloud, with Lightning Web
 
 ## Install
 
-- [Install in a sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04tXXXXXXXXXXXXXXX)
-- [Install in production or a developer org](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tXXXXXXXXXXXXXXX)
+- [Install in a sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04tg8000000huJt)
+- [Install in production or a developer org](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tg8000000huJt)
 
 ## Disclaimer
 
